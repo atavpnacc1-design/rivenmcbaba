@@ -1,0 +1,8 @@
+name: RivenTool
+version: 1.0.0
+main: com.rivenmc.tool.RivenToolPlugin
+api-version: '1.21'
+commands:
+  rivenreload:
+    description: Tum eklenti dosyalarini yedekler, sifirdan yazar, fiyatlari 5x yapar ve sunucuyu yeniden baslatir
+    usage: /<command>
